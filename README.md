@@ -4,9 +4,9 @@ My C++ solutions to a custom-modified Striver A2Z DSA sheet, organized topic by 
 
 ## 📊 Track my progress
 
-I built my own tracker for this sheet: **[Track Sheet](https://tracksheet-rehnx.vercel.app/)**. It's a full-stack web app (React, Supabase, Vercel) where I mark problems as done, to do or skipped, and it shows streaks and a year-long activity heatmap. The built-in DSA sheet has 518 problems, and you can also upload your own.
+I built my own tracker for this sheet: **[Track Sheet](https://momentum-rehnx.vercel.app/)**. It's a full-stack web app (React, Supabase, Vercel) where I mark problems as done, to do or skipped, and it shows streaks and a year-long activity heatmap. The built-in DSA sheet has 514 problems, and you can also upload your own.
 
-Source code: [rehnx95/Track-Sheet](https://github.com/rehnx95/Track-Sheet)
+Source code: [rehnx95/momentum](https://github.com/rehnx95/momentum)
 
 ## 📂 Structure
 
@@ -39,7 +39,7 @@ g++ -std=c++17 "path/to/solution.cpp" -o solution
 ## ℹ️ About
 
 - **Language:** C++
-- **Sheet:** Custom-modified Striver A2Z sheet, kept in [`source/`](https://github.com/rehnx95/Track-Sheet/tree/main/source) in the Track-Sheet repo
+- **Sheet:** Custom-modified Striver A2Z sheet, kept in [`source/`](https://github.com/rehnx95/momentum/tree/main/source) in the Momentum repo
 - **Goal:** build a strong problem-solving foundation, one pattern at a time
 
 ## 🔗 Profiles
