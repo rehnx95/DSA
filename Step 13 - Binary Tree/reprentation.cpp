@@ -8,7 +8,7 @@ struct node
     node *right;
     node(int val)
     {
-        data = val;
+        val = val;
         left = NULL;
         right = NULL;
     }
