@@ -3,7 +3,7 @@ using namespace std;
 
 struct node
 {
-    int data;
+    int val;
     node *left;
     node *right;
     node(int val)
