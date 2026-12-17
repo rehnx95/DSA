@@ -14,6 +14,10 @@ struct node
     }
 };
 
+void traversal(){
+    
+}
+
 int main()
 {
     struct node *root = new node(3);
