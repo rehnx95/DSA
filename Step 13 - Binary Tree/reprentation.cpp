@@ -14,8 +14,8 @@ struct node
     }
 };
 
-void traversal(){
-    
+void traversal(node *head)
+{
 }
 
 int main()
@@ -25,4 +25,5 @@ int main()
     root->right = new node(7);
     root->left->right = new node(11);
     root->left->left = new node(15);
+    root->right->left = new node(12);
 }
