@@ -26,4 +26,6 @@ int main()
     root->left->right = new node(11);
     root->left->left = new node(15);
     root->right->left = new node(12);
+    root->right->left = new node(12);
+
 }
