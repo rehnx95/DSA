@@ -3,7 +3,7 @@ using namespace std;
 
 int main()
 {
-    int arr[] = {1,0,1,1,1};
+    int arr[] = {1, 0, 1, 1, 1};
     int x = 0;
     int n = 5;
 

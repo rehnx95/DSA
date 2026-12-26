@@ -32,7 +32,7 @@ int main()
     int arr[] = {2, 1, 1};
     int n = 3;
     int sum = 2;
-    
+
     if (checkSubsequence(0, arr, n, 0, sum))
     {
         cout << "Yes" << endl;

@@ -30,7 +30,6 @@ int main()
     // }
     // cout << longest;
 
-
     // better tc nlogn sc 1
     // sort the array and then count the longest consecutive sequence
 
@@ -67,9 +66,9 @@ int main()
     }
     for (auto it : st)
     {
-        if (st.find(it - 1) == st.end())  // st.end point after the loop which means if that 
-        {                                 // element is found it point to some it then it does not equal to last pointer
-            int cnt = 1;                  // use to locate first element of consecutive num
+        if (st.find(it - 1) == st.end()) // st.end point after the loop which means if that
+        { // element is found it point to some it then it does not equal to last pointer
+            int cnt = 1; // use to locate first element of consecutive num
             int x = it;
             while (st.find(x + 1) != st.end())
             {

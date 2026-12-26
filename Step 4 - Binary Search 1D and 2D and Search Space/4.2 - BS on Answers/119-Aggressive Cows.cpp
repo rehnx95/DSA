@@ -21,7 +21,8 @@ bool canplace(const vector<int> &arr, int minid, int cows)
 }
 int main()
 {
-    vector<int> arr = {0, 3, 4, 7, 10, 9}; // distance btw consecutive represent distance to keep cows
+    vector<int> arr = {0, 3,  4,
+                       7, 10, 9}; // distance btw consecutive represent distance to keep cows
     int n = arr.size();
     sort(arr.begin(), arr.end());
     int cows = 4;

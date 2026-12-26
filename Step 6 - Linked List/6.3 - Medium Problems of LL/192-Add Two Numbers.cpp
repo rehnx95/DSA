@@ -1,5 +1,5 @@
 #include <bits/stdc++.h>
-    using namespace std;
+using namespace std;
 
 // basic for create a linked list
 struct node

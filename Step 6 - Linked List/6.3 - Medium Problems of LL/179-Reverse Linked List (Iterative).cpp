@@ -72,10 +72,11 @@ node *reverseoptimal(node *head)
     node *temp = head;
     while (temp)
     {
-        node *front = temp->next; // preserve temp next so that to traverse cause it break the connection
-        temp->next = prev;        // temp next connect to prev one
-        prev = temp;              // preserve prev in temp before moving temp
-        temp = front;             // now temp is at front as we store it
+        node *front =
+            temp->next;    // preserve temp next so that to traverse cause it break the connection
+        temp->next = prev; // temp next connect to prev one
+        prev = temp;       // preserve prev in temp before moving temp
+        temp = front;      // now temp is at front as we store it
     }
     return prev;
 }

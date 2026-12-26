@@ -49,6 +49,6 @@ int main()
     // reversepart(arr, 0, k - 1);
     // reversepart(arr, k, n - 1);
     // reversepart(arr, 0, n - 1);
-    leftrotate(arr,n,k);
+    leftrotate(arr, n, k);
     display(arr, n);
 }

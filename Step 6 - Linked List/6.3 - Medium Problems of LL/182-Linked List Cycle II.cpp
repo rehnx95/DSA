@@ -61,17 +61,21 @@ node *startpointbrute(node *head)
     return nullptr;
 }
 
-node* startpointoptimal(node* head){
-    node* fast=head;
-    node* slow=head;
-    while(fast!=nullptr && fast->next!=nullptr){
-        slow=slow->next;
-        fast=fast->next->next;
-        if(slow==fast){
-            slow=head;
-            while(slow!=fast){
-                slow=slow->next;
-                fast=fast->next;
+node *startpointoptimal(node *head)
+{
+    node *fast = head;
+    node *slow = head;
+    while (fast != nullptr && fast->next != nullptr)
+    {
+        slow = slow->next;
+        fast = fast->next->next;
+        if (slow == fast)
+        {
+            slow = head;
+            while (slow != fast)
+            {
+                slow = slow->next;
+                fast = fast->next;
             }
             return slow;
         }

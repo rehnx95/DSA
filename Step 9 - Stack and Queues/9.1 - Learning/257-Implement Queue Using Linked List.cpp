@@ -1,22 +1,26 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-struct Node {
+struct Node
+{
     int data;
-    Node* next;
+    Node *next;
 };
 
-struct QueueLL {
-    Node* frontNode = NULL;
-    Node* rearNode = NULL;
+struct QueueLL
+{
+    Node *frontNode = NULL;
+    Node *rearNode = NULL;
     int currSize = 0;
 };
 
-void push(QueueLL &q, int x) {
-    Node* temp = new Node();
+void push(QueueLL &q, int x)
+{
+    Node *temp = new Node();
     temp->data = x;
     temp->next = NULL;
-    if (q.rearNode == NULL) {
+    if (q.rearNode == NULL)
+    {
         q.frontNode = q.rearNode = temp;
         q.currSize++;
         return;
@@ -26,27 +30,34 @@ void push(QueueLL &q, int x) {
     q.currSize++;
 }
 
-void pop(QueueLL &q) {
-    if (q.frontNode == NULL) return;
-    Node* temp = q.frontNode;
+void pop(QueueLL &q)
+{
+    if (q.frontNode == NULL)
+        return;
+    Node *temp = q.frontNode;
     q.frontNode = q.frontNode->next;
-    if (q.frontNode == NULL) {
+    if (q.frontNode == NULL)
+    {
         q.rearNode = NULL;
     }
     delete temp;
     q.currSize--;
 }
 
-int top(QueueLL &q) {
-    if (q.frontNode == NULL) return -1;
+int top(QueueLL &q)
+{
+    if (q.frontNode == NULL)
+        return -1;
     return q.frontNode->data;
 }
 
-int size(QueueLL &q) {
+int size(QueueLL &q)
+{
     return q.currSize;
 }
 
-int main() {
+int main()
+{
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);
 

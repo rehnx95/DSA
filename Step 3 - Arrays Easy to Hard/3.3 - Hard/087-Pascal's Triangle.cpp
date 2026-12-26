@@ -1,20 +1,24 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-int getElement(int r, int c) {
+int getElement(int r, int c)
+{
     long long res = 1;
-    for (int i = 0; i < c - 1; i++) {
+    for (int i = 0; i < c - 1; i++)
+    {
         res = res * (r - 1 - i);
         res = res / (i + 1);
     }
     return (int)res;
 }
 
-vector<int> getRow(int r) {
+vector<int> getRow(int r)
+{
     vector<int> row;
     long long ans = 1;
     row.push_back(ans);
-    for (int i = 1; i < r; i++) {
+    for (int i = 1; i < r; i++)
+    {
         ans = ans * (r - i);
         ans = ans / i;
         row.push_back(ans);
@@ -22,12 +26,15 @@ vector<int> getRow(int r) {
     return row;
 }
 
-vector<vector<int>> generateTriangle(int numRows) {
+vector<vector<int>> generateTriangle(int numRows)
+{
     vector<vector<int>> ans;
-    for (int i = 0; i < numRows; i++) {
+    for (int i = 0; i < numRows; i++)
+    {
         vector<int> row;
         long long val = 1;
-        for (int j = 0; j <= i; j++) {
+        for (int j = 0; j <= i; j++)
+        {
             row.push_back(val);
             val = val * (i - j) / (j + 1);
         }
@@ -35,17 +42,20 @@ vector<vector<int>> generateTriangle(int numRows) {
     }
     return ans;
 }
-int ncr(int r, int c){
-    int res=1;
-    for(int i=0;i<c;i++){
-        res=res*(r-i);
-        res=res/(i+1);
+int ncr(int r, int c)
+{
+    int res = 1;
+    for (int i = 0; i < c; i++)
+    {
+        res = res * (r - i);
+        res = res / (i + 1);
     }
     return res;
 }
 
-int main() {
-    cout<<ncr(4,2);
+int main()
+{
+    cout << ncr(4, 2);
     // int rowIdx = 5, colIdx = 3;
     // cout << getElement(rowIdx, colIdx) << "\n";
 

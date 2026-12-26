@@ -6,7 +6,6 @@ int main()
     // brute tc n^2 sc 1
     //  2 loop solution
 
-
     // optimal tc n sc n
     // traverse from right and keep track of max element and if current element is greater than max
     int arr[] = {10, 22, 12, 0, 3, 6};

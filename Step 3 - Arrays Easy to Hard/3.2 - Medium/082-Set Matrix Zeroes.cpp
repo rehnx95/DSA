@@ -102,10 +102,7 @@ int main()
     // }
 
     // optimal approach - using first row and column as markers
-    vector<vector<int>> matrix = {{1, 1, 1, 1},
-                                  {1, 0, 1, 1},
-                                  {1, 1, 0, 1},
-                                  {1, 0, 0, 1}};
+    vector<vector<int>> matrix = {{1, 1, 1, 1}, {1, 0, 1, 1}, {1, 1, 0, 1}, {1, 0, 0, 1}};
     int m = matrix.size();
     int n = matrix[0].size();
     for (int i = 0; i < m; i++)

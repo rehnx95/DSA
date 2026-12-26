@@ -15,7 +15,7 @@ int subsequence(int idx, int arr[], int n, int s, int sum)
     // take
     s += arr[idx];
     int take = subsequence(idx + 1, arr, n, s, sum);
-    
+
     // not take
     s -= arr[idx];
     int notTake = subsequence(idx + 1, arr, n, s, sum);

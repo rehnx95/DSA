@@ -60,7 +60,8 @@ node *deleteoccu(node *head, int k)
             if (t == head)
             {
                 head = head->next;
-                if (head != nullptr)  // always check node is at null or not before linking back pointer
+                if (head !=
+                    nullptr) // always check node is at null or not before linking back pointer
                 {
                     head->back = nullptr;
                 }
@@ -72,7 +73,8 @@ node *deleteoccu(node *head, int k)
                 node *frontNode = t->next;
 
                 prevNode->next = frontNode;
-                if (frontNode != nullptr) // always check node is at null or not before linking back pointer
+                if (frontNode !=
+                    nullptr) // always check node is at null or not before linking back pointer
                 {
                     frontNode->back = prevNode;
                 }

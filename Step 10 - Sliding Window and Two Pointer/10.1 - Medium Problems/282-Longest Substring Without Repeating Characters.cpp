@@ -56,5 +56,5 @@ int main()
 {
     string s = "abcdbzaef";
     cout << optimal(s) << endl;
-    cout<< brute(s) << endl;
+    cout << brute(s) << endl;
 }

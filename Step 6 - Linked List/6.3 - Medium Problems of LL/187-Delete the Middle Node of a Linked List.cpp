@@ -47,7 +47,8 @@ void traversal(node *head)
 
 node *deletemiddle(node *head)
 {
-    if(head->next == nullptr) return nullptr;
+    if (head->next == nullptr)
+        return nullptr;
     node *slow = head;
     node *fast = head;
     fast = fast->next->next;

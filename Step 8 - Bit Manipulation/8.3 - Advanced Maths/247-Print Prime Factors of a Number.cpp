@@ -15,7 +15,7 @@ void divisor(int n)
             }
         }
     }
-    if (n > 1) 
+    if (n > 1)
     {
         ans.push_back(n);
     }

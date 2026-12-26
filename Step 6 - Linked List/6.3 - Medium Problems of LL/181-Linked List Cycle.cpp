@@ -45,26 +45,32 @@ void traversal(node *head)
     cout << endl;
 }
 
-bool loopbrute(node* head){
-   map<node*,int>mpp;
-   node* temp=head;
-   while(temp){
-    if(mpp.find(temp)!=mpp.end()){
-        return true;
+bool loopbrute(node *head)
+{
+    map<node *, int> mpp;
+    node *temp = head;
+    while (temp)
+    {
+        if (mpp.find(temp) != mpp.end())
+        {
+            return true;
+        }
+        mpp[temp]++;
+        temp = temp->next;
     }
-    mpp[temp]++;
-    temp = temp->next;
-   }
-   return false;
+    return false;
 }
 
-bool loopoptimal(node* head){
-    node* fast=head;
-    node* slow=head;
-    while(fast!=nullptr && fast->next!=nullptr){
-        slow=slow->next;
-        fast=fast->next->next;
-        if(slow==fast){
+bool loopoptimal(node *head)
+{
+    node *fast = head;
+    node *slow = head;
+    while (fast != nullptr && fast->next != nullptr)
+    {
+        slow = slow->next;
+        fast = fast->next->next;
+        if (slow == fast)
+        {
             return true;
         }
     }

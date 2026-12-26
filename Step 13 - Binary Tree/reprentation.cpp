@@ -28,6 +28,4 @@ int main()
     root->right->left = new node(12);
     root->right->left = new node(12);
     root->right->left = new node(12);
-
-
 }

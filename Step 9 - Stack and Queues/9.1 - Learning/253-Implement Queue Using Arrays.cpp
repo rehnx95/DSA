@@ -3,36 +3,45 @@ using namespace std;
 
 const int MAX_SIZE = 1000;
 
-struct MyQueue {
+struct MyQueue
+{
     int arr[MAX_SIZE];
     int start_idx = 0;
     int end_idx = 0;
     int currSize = 0;
 };
 
-void push(MyQueue &q, int x) {
-    if (q.currSize == MAX_SIZE) return;
+void push(MyQueue &q, int x)
+{
+    if (q.currSize == MAX_SIZE)
+        return;
     q.arr[q.end_idx] = x;
     q.end_idx = (q.end_idx + 1) % MAX_SIZE;
     q.currSize++;
 }
 
-void pop(MyQueue &q) {
-    if (q.currSize == 0) return;
+void pop(MyQueue &q)
+{
+    if (q.currSize == 0)
+        return;
     q.start_idx = (q.start_idx + 1) % MAX_SIZE;
     q.currSize--;
 }
 
-int top(MyQueue &q) {
-    if (q.currSize == 0) return -1;
+int top(MyQueue &q)
+{
+    if (q.currSize == 0)
+        return -1;
     return q.arr[q.start_idx];
 }
 
-int size(MyQueue &q) {
+int size(MyQueue &q)
+{
     return q.currSize;
 }
 
-int main() {
+int main()
+{
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);
 

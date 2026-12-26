@@ -2,11 +2,11 @@
 using namespace std;
 struct node
 {
-public:
+  public:
     int data;
     node *next;
 
-public:
+  public:
     node(int data1)
     {
         data = data1;

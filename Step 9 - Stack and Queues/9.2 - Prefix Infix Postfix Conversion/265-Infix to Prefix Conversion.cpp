@@ -63,11 +63,12 @@ int main()
         // for operator
         else
         {
-           // rule 1: put operator in low to high priority order
-           // rule 2: if operator is same and op is ^ then only add top to ans and pop top el
-           // rule 3: otherwise add in stack (whether it is equal or not just follow rule 1)
+            // rule 1: put operator in low to high priority order
+            // rule 2: if operator is same and op is ^ then only add top to ans and pop top el
+            // rule 3: otherwise add in stack (whether it is equal or not just follow rule 1)
 
-            while (!st.empty() && (priority(st.top()) > priority(c) || (priority(st.top()) == priority(c) && c == '^')))
+            while (!st.empty() && (priority(st.top()) > priority(c) ||
+                                   (priority(st.top()) == priority(c) && c == '^')))
             {
                 // it violate rule one or op is same and op is ^
                 ans += st.top();
@@ -84,7 +85,7 @@ int main()
         st.pop();
     }
 
-    // Reverse 
+    // Reverse
     reverse(ans.begin(), ans.end());
 
     cout << "Final Prefix: " << ans << endl; // Correct Output: +- * + a b c d f

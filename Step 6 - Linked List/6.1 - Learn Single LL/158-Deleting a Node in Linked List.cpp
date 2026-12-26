@@ -57,7 +57,7 @@ node *deletetail(node *head)
         return NULL;
     node *temp = head;
     while (temp->next->next != NULL) // second last element is not point to null so keep moving
-    {                                // once second last element point to null means we have to delete next element that is tail
+    { // once second last element point to null means we have to delete next element that is tail
         temp = temp->next;
     }
     free(temp->next); // remove the last element tail

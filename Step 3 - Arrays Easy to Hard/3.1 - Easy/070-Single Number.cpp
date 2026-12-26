@@ -55,7 +55,7 @@ int main()
     //         break;
     //     }
     // }
-    
+
     // optimal2 tc n sc 1
     int xr = 0;
     for (int i = 0; i < 7; i++)

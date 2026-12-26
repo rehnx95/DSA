@@ -57,7 +57,7 @@ node *inserttail(node *head, int el)
         return new node(el);
     node *temp = head;
     while (temp->next != NULL) // last element is not point to null so keep moving
-    {                          // last element point to null means we have to add next element that is tail
+    { // last element point to null means we have to add next element that is tail
         temp = temp->next;
     }
     node *newnode = new node(el); // add tail that point to null

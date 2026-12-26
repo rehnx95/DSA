@@ -21,10 +21,7 @@ int lowerbound(int arr[], int x, int n)
 }
 int main()
 {
-    int matrix[4][4] = {{1, 1, 1, 1},
-                        {0, 0, 1, 1},
-                        {0, 1, 1, 1},
-                        {1, 1, 1, 1}};
+    int matrix[4][4] = {{1, 1, 1, 1}, {0, 0, 1, 1}, {0, 1, 1, 1}, {1, 1, 1, 1}};
     int n = 4, m = 4;
     // brute
     //     int mx = -1;
@@ -46,8 +43,9 @@ int main()
     //     cout << idx;
 
     // optimal tc nlogm sc 1
-    // since 1's are on right side we can use binary search to find first occurence of 1 and then number of 1's will be m - index of first 1
-    
+    // since 1's are on right side we can use binary search to find first occurence of 1 and then
+    // number of 1's will be m - index of first 1
+
     int mx = -1;
     int idx = -1;
     for (int i = 0; i < n; i++)

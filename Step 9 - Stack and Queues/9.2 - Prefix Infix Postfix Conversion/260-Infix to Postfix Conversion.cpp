@@ -54,8 +54,8 @@ int main()
         else
         {
             // rule 1: put operator in strictly low to high priority order
-            // rule 2: if operator is same it disobey rule one 
-           
+            // rule 2: if operator is same it disobey rule one
+
             while (!st.empty() && priority(st.top()) >= priority(c))
             {
                 // it violate rule 1

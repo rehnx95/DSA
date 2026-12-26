@@ -14,11 +14,11 @@ bool bloom(int arr[], int day, int m, int k, int n)
         }
         else
         {
-            noofbouq += count / k; // think 
+            noofbouq += count / k; // think
             count = 0;
         }
     }
-    noofbouq += count / k;  // think
+    noofbouq += count / k; // think
     if (noofbouq >= m)
     {
         return true;

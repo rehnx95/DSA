@@ -2,7 +2,8 @@
 #include <string>
 using namespace std;
 
-int main() {
+int main()
+{
     string s = "abc";
     int n = s.length();
 
@@ -11,8 +12,10 @@ int main() {
 
     // Method 2: Counting by actually generating them with loops
     int countWithLoops = 0;
-    for (int i = 0; i < n; i++) {
-        for (int j = i; j < n; j++) {
+    for (int i = 0; i < n; i++)
+    {
+        for (int j = i; j < n; j++)
+        {
             countWithLoops++; // Increments for every valid substring found
         }
     }

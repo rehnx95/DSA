@@ -7,7 +7,7 @@ using namespace std;
 vector<int> nextGreaterCircularBrute(vector<int> &arr)
 {
     int n = arr.size();
-    vector<int> ans(n, -1); 
+    vector<int> ans(n, -1);
 
     for (int i = 0; i < n; i++)
     {
@@ -17,36 +17,41 @@ vector<int> nextGreaterCircularBrute(vector<int> &arr)
             int idx = j % n; // Wrap around index using modulo
             if (arr[idx] > arr[i])
             {
-                ans[i] = arr[idx]; 
-                break; // Stop immediately once found            
+                ans[i] = arr[idx];
+                break; // Stop immediately once found
             }
         }
     }
-    return ans; 
+    return ans;
 }
 
 // 2. OPTIMAL APPROACH (Monotonic Stack)
 // Time Complexity: O(N) - Each element is pushed and popped at most twice
 // Space Complexity: O(N) - Used by the stack to store elements
-vector<int> nextGreaterCircularOptimal(vector<int> &arr) {
+vector<int> nextGreaterCircularOptimal(vector<int> &arr)
+{
     int n = arr.size();
     vector<int> ans(n, -1);
     stack<int> st;
 
     // Loop from 2N-1 down to 0 to simulate doubling the array
-    for (int i = 2 * n - 1; i >= 0; i--) {
+    for (int i = 2 * n - 1; i >= 0; i--)
+    {
         // Pop smaller or equal elements since they can't be the next greater
-        while (!st.empty() && st.top() <= arr[i % n]) {
+        while (!st.empty() && st.top() <= arr[i % n])
+        {
             st.pop();
         }
 
         // Fill answers only for the actual elements (0 to n-1 indices)
-        if (i < n) {
-            if (!st.empty()) {
+        if (i < n)
+        {
+            if (!st.empty())
+            {
                 ans[i] = st.top();
             }
         }
-        
+
         // Push current element to stack for elements to its left
         st.push(arr[i % n]);
     }
@@ -57,21 +62,24 @@ int main()
 {
     // Test Example Array
     vector<int> arr = {3, 8, 4, 1, 2};
-    
+
     cout << "Original Array: ";
-    for (int x : arr) cout << x << " ";
+    for (int x : arr)
+        cout << x << " ";
     cout << "\n\n";
 
     // Run Brute Force
     vector<int> brute_ans = nextGreaterCircularBrute(arr);
     cout << "Brute Force Result: ";
-    for (int x : brute_ans) cout << x << " ";
+    for (int x : brute_ans)
+        cout << x << " ";
     cout << "\n";
 
     // Run Optimal
     vector<int> optimal_ans = nextGreaterCircularOptimal(arr);
     cout << "Optimal Stack Result: ";
-    for (int x : optimal_ans) cout << x << " ";
+    for (int x : optimal_ans)
+        cout << x << " ";
     cout << "\n";
 
     return 0;

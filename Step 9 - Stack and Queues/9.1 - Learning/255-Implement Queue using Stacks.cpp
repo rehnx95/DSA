@@ -1,43 +1,55 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-struct QueueS {
+struct QueueS
+{
     stack<int> input;
     stack<int> output;
 };
 
-void push(QueueS &qs, int x) {
+void push(QueueS &qs, int x)
+{
     qs.input.push(x);
 }
 
-void pop(QueueS &qs) {
-    if (qs.output.empty()) {
-        while (!qs.input.empty()) {
+void pop(QueueS &qs)
+{
+    if (qs.output.empty())
+    {
+        while (!qs.input.empty())
+        {
             qs.output.push(qs.input.top());
             qs.input.pop();
         }
     }
-    if (!qs.output.empty()) {
+    if (!qs.output.empty())
+    {
         qs.output.pop();
     }
 }
 
-int top(QueueS &qs) {
-    if (qs.output.empty()) {
-        while (!qs.input.empty()) {
+int top(QueueS &qs)
+{
+    if (qs.output.empty())
+    {
+        while (!qs.input.empty())
+        {
             qs.output.push(qs.input.top());
             qs.input.pop();
         }
     }
-    if (qs.output.empty()) return -1;
+    if (qs.output.empty())
+        return -1;
     return qs.output.top();
 }
 
-int size(QueueS &qs) {
+int size(QueueS &qs)
+{
     return qs.input.size() + qs.output.size();
 }
 
-int main() {
+int main()
+{
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);
 

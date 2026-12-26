@@ -11,7 +11,7 @@ int main()
     int arr[n];
     // map<int, int> mpp;
     unordered_map<int, int> mpp;
-    // it does not sort 
+    // it does not sort
 
     cout << "enter array elements: ";
     for (int i = 0; i < n; i++)

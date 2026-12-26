@@ -1,8 +1,10 @@
 #include <bits/stdc++.h>
 using namespace std;
-class Solution {
-public:
-    int romanToInt(string s) {
+class Solution
+{
+  public:
+    int romanToInt(string s)
+    {
         map<char, int> val;
         val['I'] = 1;
         val['V'] = 5;
@@ -11,12 +13,16 @@ public:
         val['C'] = 100;
         val['D'] = 500;
         val['M'] = 1000;
-        int ans=0;
-        for (int i = 0; i < s.size(); i++) {
-            if (i + 1 < s.length() && val[s[i]] < val[s[i + 1]]) {
+        int ans = 0;
+        for (int i = 0; i < s.size(); i++)
+        {
+            if (i + 1 < s.length() && val[s[i]] < val[s[i + 1]])
+            {
                 ans -= val[s[i]];
-            } else {
-                ans+=val[s[i]];
+            }
+            else
+            {
+                ans += val[s[i]];
             }
         }
         return ans;

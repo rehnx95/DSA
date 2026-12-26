@@ -3,7 +3,7 @@ using namespace std;
 
 struct heap
 {
-public:
+  public:
     int arr[100];
     int size;
 
@@ -56,7 +56,8 @@ public:
             {
                 largest = leftidx;
             }
-            if (rightidx <= size && arr[largest] < arr[rightidx]) // Here Largest is updated if above cond met
+            if (rightidx <= size &&
+                arr[largest] < arr[rightidx]) // Here Largest is updated if above cond met
             {
                 largest = rightidx;
             }

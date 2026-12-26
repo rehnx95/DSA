@@ -16,13 +16,16 @@ int sum1_max(vector<int> &arr)
     return sum;
 }
 
-vector<int> getPGE(vector<int> &arr) {
+vector<int> getPGE(vector<int> &arr)
+{
     int n = arr.size();
     stack<int> st;
     vector<int> pge_indices(n);
-    
-    for (int i = 0; i < n; i++) {
-        while (!st.empty() && arr[st.top()] <= arr[i]) {
+
+    for (int i = 0; i < n; i++)
+    {
+        while (!st.empty() && arr[st.top()] <= arr[i])
+        {
             st.pop();
         }
         pge_indices[i] = st.empty() ? -1 : st.top();
@@ -31,13 +34,16 @@ vector<int> getPGE(vector<int> &arr) {
     return pge_indices;
 }
 
-vector<int> getNGE(vector<int> &arr) {
+vector<int> getNGE(vector<int> &arr)
+{
     int n = arr.size();
     stack<int> st;
     vector<int> nge_indices(n);
-    
-    for (int i = n - 1; i >= 0; i--) {
-        while (!st.empty() && arr[st.top()] < arr[i]) {
+
+    for (int i = n - 1; i >= 0; i--)
+    {
+        while (!st.empty() && arr[st.top()] < arr[i])
+        {
             st.pop();
         }
         nge_indices[i] = st.empty() ? n : st.top();
@@ -46,21 +52,23 @@ vector<int> getNGE(vector<int> &arr) {
     return nge_indices;
 }
 
-int sum2_max(vector<int> &arr) {
+int sum2_max(vector<int> &arr)
+{
     int n = arr.size();
     vector<int> pge_arr = getPGE(arr);
     vector<int> nge_arr = getNGE(arr);
-    
+
     long long total_sum = 0;
     long long mod = 1e9 + 7;
-    
-    for (int i = 0; i < n; i++) {
+
+    for (int i = 0; i < n; i++)
+    {
         long long left_dist = i - pge_arr[i];
         long long right_dist = nge_arr[i] - i;
-        
+
         long long total_subarrays = (left_dist * right_dist) % mod;
         long long contribution = (total_subarrays * arr[i]) % mod;
-        
+
         total_sum = (total_sum + contribution) % mod;
     }
     return total_sum;

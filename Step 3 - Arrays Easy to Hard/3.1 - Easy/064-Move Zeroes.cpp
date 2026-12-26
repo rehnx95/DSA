@@ -36,7 +36,7 @@ int main()
             break;
         }
     }
-    for (int i = j+1; i < 7; i++)
+    for (int i = j + 1; i < 7; i++)
     {
         if (arr[i] != 0)
         {

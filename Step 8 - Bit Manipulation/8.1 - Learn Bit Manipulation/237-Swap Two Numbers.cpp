@@ -1,6 +1,7 @@
 #include <iostream>
 
-int main() {
+int main()
+{
     int a = 10;
     int b = 50;
 

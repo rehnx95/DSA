@@ -45,15 +45,16 @@ void traversal(node *head)
     cout << endl;
 }
 
-node* middle(node* head){
-     node* fast=head;
-        node* slow=head;
-        while(fast!=nullptr && fast->next!=nullptr){
-            slow=slow->next;
-            fast=fast->next->next;
-          
-        }
-        return slow;
+node *middle(node *head)
+{
+    node *fast = head;
+    node *slow = head;
+    while (fast != nullptr && fast->next != nullptr)
+    {
+        slow = slow->next;
+        fast = fast->next->next;
+    }
+    return slow;
 }
 int main()
 {

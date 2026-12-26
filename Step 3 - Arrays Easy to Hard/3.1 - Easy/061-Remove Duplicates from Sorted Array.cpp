@@ -8,10 +8,10 @@ int main()
     set<int> st;
     for (int i = 0; i < 7; i++)
     {
-        st.insert(arr[i]);  
+        st.insert(arr[i]);
     }
     int idx = 0;
-    for (auto it : st)   
+    for (auto it : st)
     {
         arr[idx] = it;
         idx++;

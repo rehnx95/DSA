@@ -9,19 +9,19 @@ int power(int mid, int n, int m)
     for (int i = 1; i <= n; i++)
     {
         p = p * mid;
-        if (p > m)  // greater than m so eliminate right half
+        if (p > m) // greater than m so eliminate right half
             return 2;
     }
-    if (p == m)   // found mid^n print ans
+    if (p == m) // found mid^n print ans
         return 1;
-    return 0;    // less than m so eliminate left half
+    return 0; // less than m so eliminate left half
 }
 int main()
 {
     int n = 4;
     int m = 256;
     int low = 1, high = m;
-    int ans=-1;
+    int ans = -1;
 
     while (low <= high)
     {
@@ -41,5 +41,5 @@ int main()
             low = mid + 1;
         }
     }
-    cout << ans<<endl;
+    cout << ans << endl;
 }

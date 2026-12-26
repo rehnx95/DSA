@@ -16,9 +16,7 @@ bool recu(string s, int idx, int open)
     }
     else
     {
-        return recu(s, idx + 1, open + 1) ||
-               recu(s, idx + 1, open - 1) ||
-               recu(s, idx + 1, open);
+        return recu(s, idx + 1, open + 1) || recu(s, idx + 1, open - 1) || recu(s, idx + 1, open);
     }
 }
 bool brute(string s)

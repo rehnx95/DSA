@@ -18,7 +18,7 @@ int main()
             mn = min(mn, nums[low]);
             break;
         }
-        
+
         if (nums[mid] >= nums[low])
         {
             mn = min(mn, nums[low]);

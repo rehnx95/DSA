@@ -2,7 +2,7 @@
 using namespace std;
 class Solution
 {
-public:
+  public:
     bool isAnagram(string s, string t)
     {
         sort(s.begin(), s.end());

@@ -3,8 +3,7 @@ using namespace std;
 
 string keypad(int digit)
 {
-    const vector<string> list = {
-        "", "", "abc", "def", "ghi", "jkl", "mno", "pqrs", "tuv", "wxyz"};
+    const vector<string> list = {"", "", "abc", "def", "ghi", "jkl", "mno", "pqrs", "tuv", "wxyz"};
     return list[digit];
 }
 

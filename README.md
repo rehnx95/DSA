@@ -36,6 +36,15 @@ g++ -std=c++17 "path/to/solution.cpp" -o solution
 ./solution
 ```
 
+## 🧹 Formatting
+
+All C++ files follow the rules in [`.clang-format`](./.clang-format): four-space indentation,
+Allman braces, and a 100-character line limit. Format a file with:
+
+```bash
+clang-format -i "path/to/solution.cpp"
+```
+
 ## ℹ️ About
 
 - **Language:** C++
