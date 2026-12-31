@@ -1,12 +1,12 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-struct node
+struct tree
 {
     int val;
-    node *left;
-    node *right;
-    node(int val)
+    tree *left;
+    tree *right;
+    tree(int val)
     {
         val = val;
         left = NULL;
@@ -14,18 +14,14 @@ struct node
     }
 };
 
-void traversal(node *head)
-{
-}
-
 int main()
 {
-    struct node *root = new node(3);
-    root->left = new node(5);
-    root->right = new node(7);
-    root->left->right = new node(11);
-    root->left->left = new node(15);
-    root->right->left = new node(12);
-    root->right->left = new node(12);
-    root->right->left = new node(12);
+    struct tree *root = new tree(3);
+    root->left = new tree(5);
+    root->right = new tree(7);
+    root->left->right = new tree(11);
+    root->left->left = new tree(15);
+    root->right->left = new tree(12);
+    root->right->left = new tree(12);
+    root->right->left = new tree(12);
 }
