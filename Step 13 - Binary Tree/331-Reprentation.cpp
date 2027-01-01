@@ -6,9 +6,9 @@ struct tree
     int val;
     tree *left;
     tree *right;
-    tree(int val)
+    tree(int data)
     {
-        val = val;
+        val = data;
         left = NULL;
         right = NULL;
     }
